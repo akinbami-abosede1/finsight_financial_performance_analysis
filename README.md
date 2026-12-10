@@ -130,7 +130,7 @@ Overall, the findings show that operating expenses are concentrated in a few dep
 
 ## Project Files
 
-The repository contains the Power BI project file, project documentation and relevant dashboard screenshots.
+The repository contains the The dataset used, Power BI project file and project documentation
 
 ## Conclusion
 
